@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programa de Ativação e Licenciamento da Marca — Itajaí. A Cidade Maix Quirida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..700,0..100,0..1&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --primary:#16295B; --accent:#FFD91A; --surface:#F9F8F2; --ink:#282623;
+    --ink-muted:#6C6657; --ink-subtle:#9E9B90; --graphite:#4C4840;
+    --blue-deep:#2D6AAA; --blue-cyan:#4DAEC4; --blue-sky:#4B99CB;
+    --green:#5DBC35; --green-lime:#A2C133; --amber:#FFB31A; --salmon:#FFA25C;
+    --orange:#F77B14; --gold-beige:#CEA063;
+    --line:#E4E1D6; --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Poppins",system-ui,sans-serif;
+    color:var(--ink); background:var(--surface);
+    font-size:16px; line-height:1.62; -webkit-font-smoothing:antialiased;
+  }
+  .display{font-family:"Fraunces",Georgia,serif;font-variation-settings:"opsz" 144,"SOFT" 30,"WONK" 0;font-weight:500;letter-spacing:-0.03em;line-height:1.02}
+  .fr{font-family:"Fraunces",Georgia,serif;font-variation-settings:"opsz" 96,"SOFT" 30,"WONK" 0;font-weight:500;letter-spacing:-0.02em}
+  .eyebrow{font-family:"Poppins";font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--blue-deep)}
+  a{color:var(--primary);text-decoration:none}
+
+  /* ---------- PAGE SHELL ---------- */
+  .wrap{max-width:1080px;margin:0 auto;padding:0 40px}
+  section.block{padding:64px 0;border-top:1px solid var(--line)}
+  section.block:first-of-type{border-top:none}
+
+  /* ---------- COVER ---------- */
+  .cover{
+    background:
+      radial-gradient(120% 120% at 85% -10%, rgba(255,217,26,0.14) 0%, rgba(255,217,26,0) 45%),
+      linear-gradient(150deg,#0f1e45 0%,#16295B 55%,#1d3670 100%);
+    color:#fff; padding:76px 0 64px; position:relative; overflow:hidden;
+  }
+  .cover:before{content:"";position:absolute;inset:0;background:
+    repeating-linear-gradient(115deg,rgba(255,255,255,0.03) 0 2px,transparent 2px 46px);pointer-events:none}
+  .cover .wrap{position:relative}
+  .cover-top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:72px}
+  .conv-mark{display:flex;flex-direction:column;gap:2px}
+  .conv-mark .cvb{font-family:"Fraunces";font-variation-settings:"opsz" 40;font-weight:500;font-size:19px;letter-spacing:-0.01em;color:#fff}
+  .conv-mark .cvb small{display:block;font-family:"Poppins";font-size:10.5px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-top:3px}
+  .logo-slot{border:1px dashed rgba(255,255,255,0.35);border-radius:8px;padding:10px 16px;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.6);text-align:center;line-height:1.5}
+  .cover .kicker{font-size:12px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:22px}
+  .cover h1{font-size:60px;line-height:1.0;margin-bottom:8px}
+  .cover .h1sub{font-size:60px;line-height:1.02;color:var(--accent)}
+  .cover .lede{font-size:19px;font-weight:300;line-height:1.55;max-width:640px;margin-top:28px;color:rgba(255,255,255,0.9)}
+  .cover-meta{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:52px;padding-top:26px;border-top:1px solid rgba(255,255,255,0.18)}
+  .cover-meta div{font-size:12.5px;line-height:1.5}
+  .cover-meta .lbl{font-size:10px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:3px}
+  .cover-meta .val{color:rgba(255,255,255,0.92)}
+
+  /* ---------- TYPOGRAPHY ---------- */
+  h2.sec{font-size:36px;line-height:1.06;margin:0 0 6px;font-family:"Fraunces";font-variation-settings:"opsz" 96,"SOFT" 30,"WONK" 0;font-weight:500;letter-spacing:-0.02em;color:var(--primary)}
+  .sec-num{font-family:"Poppins";font-size:13px;font-weight:600;letter-spacing:0.16em;color:var(--orange);text-transform:uppercase;display:block;margin-bottom:14px}
+  .sec-lead{font-size:18px;font-weight:300;line-height:1.6;color:var(--graphite);max-width:760px;margin:14px 0 34px}
+  h3.sub{font-size:21px;font-weight:600;color:var(--primary);margin:38px 0 12px;letter-spacing:-0.01em}
+  h4.min{font-size:15px;font-weight:600;color:var(--ink);margin:22px 0 8px;letter-spacing:0.01em}
+  p{margin:0 0 14px;color:var(--graphite)}
+  p strong{color:var(--ink);font-weight:600}
+  ul,ol{margin:0 0 16px;padding-left:20px;color:var(--graphite)}
+  li{margin-bottom:7px}
+  .lead-in{color:var(--primary);font-weight:600}
+
+  /* ---------- COMPONENTS ---------- */
+  .grid{display:grid;gap:20px}
+  .g2{grid-template-columns:1fr 1fr}
+  .g3{grid-template-columns:1fr 1fr 1fr}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px}
+  .card h4{font-size:15px;font-weight:600;color:var(--primary);margin-bottom:8px}
+  .card p{font-size:14px;line-height:1.55;margin-bottom:0}
+  .card .ico{font-size:12px;font-weight:700;letter-spacing:0.1em;color:var(--orange);text-transform:uppercase;margin-bottom:10px;display:block}
+
+  .featured{background:var(--primary);color:#fff;border:none;border-radius:14px;padding:34px}
+  .featured h3,.featured h4{color:#fff}
+  .featured p{color:rgba(255,255,255,0.86)}
+  .featured .eyebrow{color:var(--accent)}
+
+  .callout{background:#fffdf2;border:1px solid #f0e6b8;border-left:4px solid var(--accent);border-radius:8px;padding:20px 24px;margin:24px 0}
+  .callout .lbl{font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--brown-gold,#A86B11);margin-bottom:6px}
+  .callout p{margin-bottom:0;font-size:14.5px;color:var(--graphite)}
+  .callout.blue{background:#f1f5fb;border-color:#cfddf0;border-left-color:var(--blue-deep)}
+  .callout.blue .lbl{color:var(--blue-deep)}
+
+  /* flow diagram */
+  .flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin:30px 0 8px;counter-reset:step}
+  .flow .step{flex:1 1 0;min-width:150px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 18px;position:relative}
+  .flow .step .n{width:30px;height:30px;border-radius:50%;background:var(--primary);color:#fff;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+  .flow .step h5{font-size:14.5px;font-weight:600;color:var(--primary);margin-bottom:5px}
+  .flow .step p{font-size:12.5px;line-height:1.45;margin:0;color:var(--ink-muted)}
+  .flow .arrow{display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:22px;font-weight:700;padding:0 6px}
+
+  /* tables */
+  table{width:100%;border-collapse:collapse;margin:22px 0;font-size:13.5px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{background:var(--primary);color:#fff;font-weight:600;font-size:12px;letter-spacing:0.03em;border-bottom:none}
+  thead th:first-child{border-radius:8px 0 0 0}
+  thead th:last-child{border-radius:0 8px 0 0}
+  tbody tr:nth-child(even){background:#faf9f3}
+  td .yes{color:var(--green);font-weight:700}
+  td .no{color:var(--ink-subtle)}
+  td .opt{color:var(--orange);font-weight:600;font-size:12px}
+  .tier-h{font-weight:600;color:var(--primary)}
+  caption{caption-side:bottom;font-size:11.5px;color:var(--ink-subtle);text-align:left;padding-top:8px}
+
+  /* tier cards */
+  .tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:26px 0}
+  .tier{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+  .tier .cap{padding:16px 18px;color:#fff}
+  .tier.t1 .cap{background:var(--blue-sky)}
+  .tier.t2 .cap{background:var(--blue-deep)}
+  .tier.t3 .cap{background:var(--primary)}
+  .tier.t4 .cap{background:linear-gradient(135deg,#16295B,#3a2e0a)}
+  .tier .cap .lv{font-size:10px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;opacity:0.85}
+  .tier .cap .nm{font-family:"Fraunces";font-variation-settings:"opsz" 40;font-size:20px;font-weight:500;line-height:1.1;margin-top:3px}
+  .tier .bd{padding:16px 18px;font-size:12.5px;color:var(--ink-muted);line-height:1.5;flex:1}
+  .tier .bd .price{display:block;color:var(--primary);font-weight:600;font-size:13px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+
+  /* stat row */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:26px 0}
+  .stat{border-left:3px solid var(--accent);padding:4px 0 4px 16px}
+  .stat .big{font-family:"Fraunces";font-variation-settings:"opsz" 72;font-size:38px;font-weight:500;color:var(--primary);line-height:1;letter-spacing:-0.02em}
+  .stat .cap2{font-size:12px;color:var(--ink-muted);margin-top:6px;line-height:1.4}
+
+  /* benchmark cards */
+  .bm{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 24px}
+  .bm .flag{font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:4px}
+  .bm h4{font-size:16px;color:var(--primary);margin-bottom:8px}
+  .bm p{font-size:13.5px;line-height:1.5;margin-bottom:10px}
+  .bm .take{font-size:13px;background:#f6faf3;border-radius:6px;padding:10px 12px;color:var(--graphite);border-left:3px solid var(--green)}
+  .bm .take b{color:var(--primary)}
+
+  .pill{display:inline-block;font-size:11px;font-weight:600;letter-spacing:0.06em;background:#eef1f8;color:var(--primary);border-radius:999px;padding:3px 11px;margin:0 6px 6px 0}
+
+  /* TOC */
+  .toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:30px 34px;margin-top:8px}
+  .toc ol{list-style:none;padding:0;margin:0;column-count:2;column-gap:44px}
+  .toc li{margin-bottom:11px;font-size:14px;break-inside:avoid;display:flex;gap:12px;align-items:baseline}
+  .toc li a{color:var(--graphite);font-weight:400}
+  .toc li a:hover{color:var(--primary)}
+  .toc li .tn{font-family:"Fraunces";font-variation-settings:"opsz" 40;color:var(--orange);font-weight:500;min-width:22px}
+
+  .roadmap{position:relative;margin:26px 0;padding-left:0}
+  .phase{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+  .phase:first-child{border-top:none}
+  .phase .when{font-weight:600;color:var(--orange);font-size:13.5px}
+  .phase .when small{display:block;color:var(--ink-subtle);font-weight:400;font-size:11.5px;margin-top:2px}
+  .phase h4{margin:0 0 6px;font-size:15px;color:var(--primary)}
+  .phase p{font-size:13.5px;margin:0}
+
+  footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:44px 0;font-size:12.5px;margin-top:0}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;align-items:flex-end}
+  footer strong{color:#fff;font-family:"Fraunces";font-variation-settings:"opsz" 40;font-weight:500;font-size:16px}
+  footer .accent{color:var(--accent)}
+
+  .two-col{columns:2;column-gap:40px}
+  .two-col li{break-inside:avoid}
+
+  /* ---------- PRINT ---------- */
+  @media print{
+    @page{size:A4;margin:14mm 13mm}
+    body{font-size:10.3px;background:#fff}
+    .wrap{max-width:none;padding:0}
+    .cover{padding:24mm 0;min-height:auto}
+    .cover h1,.cover .h1sub{font-size:40px}
+    section.block{padding:9mm 0;break-inside:auto}
+    h2.sec{font-size:25px;break-after:avoid}
+    h3.sub,h4.min{break-after:avoid}
+    .card,.bm,.tier,.callout,.flow .step,.phase,.stat,table,tr{break-inside:avoid}
+    .no-print{display:none!important}
+    .toc ol{column-count:2}
+    .cover:before{display:none}
+    a{color:var(--primary)}
+    .featured{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .break{break-before:page}
+  }
+  @media(max-width:820px){
+    .g2,.g3,.g4,.tiers,.stats{grid-template-columns:1fr}
+    .cover h1,.cover .h1sub{font-size:40px}
+    .toc ol{column-count:1}
+    .two-col{columns:1}
+    .phase{grid-template-columns:1fr}
+    .wrap{padding:0 22px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<header class="cover">
+  <div class="wrap">
+    <div class="cover-top">
+      <div class="conv-mark">
+        <span class="cvb">Convention &amp; Visitors Bureau<small>Itajaí · Santa Catarina</small></span>
+      </div>
+      <div class="logo-slot">Espaço reservado<br>logo do Convention</div>
+    </div>
+    <div class="kicker">Programa Institucional · Marca da Cidade</div>
+    <h1 class="display">Programa de Ativação<br>e Licenciamento da Marca</h1>
+    <div class="h1sub display">Itajaí. A Cidade Maix Quirida.</div>
+    <p class="lede">Um norte único pra cidade inteira contar Itajaí do mesmo jeito. Este plano organiza, regulamenta e amplia o uso da marca da cidade por toda a cadeia do turismo — pra que hotéis, restaurantes, atrativos, agências e eventos falem a mesma língua e transformem a Maix Quirida num movimento coletivo do destino.</p>
+    <div class="cover-meta">
+      <div><span class="lbl">Documento</span><span class="val">Plano Estratégico de Ativação e Licenciamento</span></div>
+      <div><span class="lbl">Marca registrada por</span><span class="val">Convention &amp; Visitors Bureau de Itajaí</span></div>
+      <div><span class="lbl">Desenvolvida com</span><span class="val">SETUR — Secretaria de Turismo e Eventos de Itajaí</span></div>
+      <div><span class="lbl">Versão</span><span class="val">1.0 · minuta para contribuição do Convention</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SUMÁRIO EXECUTIVO ============ -->
+<section class="block wrap">
+  <span class="eyebrow">Sumário executivo</span>
+  <h2 class="sec fr" style="margin-top:8px">Um norte pra cidade inteira contar Itajaí</h2>
+  <p class="sec-lead">Até agora, Itajaí não tinha uma marca de cidade. Cada empresa comunicava como entendia, podia ou achava melhor — e o destino falava em muitas vozes, sem norte. Este programa muda isso: coloca nas mãos de quem faz o turismo acontecer — hotéis, restaurantes, atrativos, agências, receptivos, eventos e comércio — uma marca única, a <strong>“A Cidade Maix Quirida”</strong>, com regras claras e qualidade garantida. O foco não é sustentar o Convention: é <strong>unir a cidade em torno de uma só forma de vender Itajaí</strong>, pra que todo mundo saiba comunicar o destino e, juntos, torná-lo uma marca forte.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="big">1</div><div class="cap2">marca única pra cidade inteira comunicar Itajaí do mesmo jeito</div></div>
+    <div class="stat"><div class="big">4</div><div class="cap2">categorias de participação, da entrada ao destaque</div></div>
+    <div class="stat"><div class="big">12</div><div class="cap2">meses de calendário de ativação, mantendo a marca viva o ano todo</div></div>
+    <div class="stat"><div class="big">3</div><div class="cap2">trilhas que sustentam o programa e reinvestem no destino</div></div>
+  </div>
+
+  <div class="grid g3" style="margin-top:8px">
+    <div class="card"><span class="ico">O problema</span><p>Itajaí não tinha marca de cidade. Cada empresa comunicava como entendia, podia ou achava melhor — sem norte, sem padrão, sem unidade. O destino falava em muitas vozes ao mesmo tempo.</p></div>
+    <div class="card"><span class="ico">A resposta</span><p>Um programa do Convention que dá à cidade um norte único: licencia a marca por categoria de associado, entrega arquivos e benefícios reais, e organiza campanhas e licenciamento de produtos.</p></div>
+    <div class="card"><span class="ico">O resultado</span><p>Uma cidade que fala a mesma língua: marca padronizada e onipresente, mais associados e um destino que se comunica como uma coisa só. Do rio pro mar, um só Itajaí.</p></div>
+  </div>
+
+  <div class="callout blue">
+    <div class="lbl">Princípio estruturante do programa</div>
+    <p>As melhores práticas internacionais separam três coisas que costumam ser confundidas: <strong>(1) a licença de uso da marca</strong> — simples e de baixo atrito, para a marca se espalhar; <strong>(2) a associação por categoria</strong> — que concede benefícios e sustenta o programa; e <strong>(3) o licenciamento comercial de produtos</strong> — que gera royalties. Este plano mantém as três trilhas distintas e articuladas.</p>
+  </div>
+</section>
+
+<!-- ============ ÍNDICE ============ -->
+<section class="block wrap">
+  <span class="eyebrow">Como ler este documento</span>
+  <h2 class="sec fr" style="margin-top:8px">Índice</h2>
+  <div class="toc">
+    <ol>
+      <li><span class="tn">1</span><a href="#s1">Por que existe este programa</a></li>
+      <li><span class="tn">2</span><a href="#s2">Como funciona — o ciclo do programa</a></li>
+      <li><span class="tn">3</span><a href="#s3">Categorias de participação e naming</a></li>
+      <li><span class="tn">4</span><a href="#s4">Benefícios por categoria</a></li>
+      <li><span class="tn">5</span><a href="#s5">Política de licenciamento</a></li>
+      <li><span class="tn">6</span><a href="#s6">Campanhas cooperadas</a></li>
+      <li><span class="tn">7</span><a href="#s7">Banco oficial de conteúdo</a></li>
+      <li><span class="tn">8</span><a href="#s8">Programa de ativação anual</a></li>
+      <li><span class="tn">9</span><a href="#s9">Governança</a></li>
+      <li><span class="tn">10</span><a href="#s10">Indicadores de sucesso</a></li>
+      <li><span class="tn">11</span><a href="#s11">Oportunidades comerciais e receita</a></li>
+      <li><span class="tn">12</span><a href="#s12">Referências e benchmarks</a></li>
+      <li><span class="tn">13</span><a href="#s13">Calendário e roteiro de implantação</a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 1. POR QUE EXISTE ============ -->
+<section class="block wrap break" id="s1">
+  <span class="sec-num">Seção 1</span>
+  <h2 class="sec">Por que existe este programa</h2>
+  <p class="sec-lead">A marca de um destino só tem força quando todo mundo que vive dele usa ela do mesmo jeito. Este programa existe pra dar à cidade um norte único de comunicação: a marca “A Cidade Maix Quirida”, registrada pelo Convention e desenvolvida em parceria com a SETUR, operada coletivamente por toda a cadeia do turismo.</p>
+
+  <h3 class="sub">O ponto de partida: uma cidade sem norte</h3>
+  <p>Até agora, Itajaí não tinha uma marca de cidade. Cada hotel, cada restaurante, cada atrativo comunicava como entendia, podia ou achava melhor. O resultado era um destino que falava em muitas vozes ao mesmo tempo — sem unidade, sem padrão, sem uma forma reconhecível de se apresentar ao visitante.</p>
+  <p>A “Maix Quirida” muda esse ponto de partida. Pela primeira vez, a cidade inteira ganha um norte comum pra contar Itajaí. Não é padronizar por padronizar: é <strong>todo mundo saber como vender a cidade</strong> — e, juntos, torná-la uma marca forte.</p>
+
+  <h3 class="sub">A missão do Convention</h3>
+  <p>O Convention &amp; Visitors Bureau de Itajaí existe para fortalecer o destino, atrair fluxo qualificado, apoiar a captação de eventos e representar os interesses da cadeia turística. A marca da cidade — registrada pelo próprio Convention e desenvolvida em parceria com a SETUR — é o ativo que unifica esses esforços. Ao assumir a operação do programa, o Convention passa a oferecer aos associados algo tangível, e não apenas representação institucional.</p>
+
+  <h3 class="sub">Por que a marca importa para o destino</h3>
+  <div class="grid g2">
+    <div class="card"><h4>Unidade percebida</h4><p>Quando dezenas de empresas exibem a mesma marca, o visitante percebe Itajaí como um destino coeso, não como um aglomerado de negócios isolados. Coesão é o que separa um destino de uma cidade que também tem turismo.</p></div>
+    <div class="card"><h4>Pertencimento e orgulho</h4><p>“Maix Quirida” nasce do jeito local de falar. Ao adotá-la, a empresa afirma que é daqui, que faz parte. É identidade cultural convertida em ativo econômico compartilhado.</p></div>
+    <div class="card"><h4>Confiança do visitante</h4><p>Uma marca aplicada com padrão e critério de qualidade vira selo: sinaliza ao turista que aquele estabelecimento pertence ao turismo oficial da cidade e foi reconhecido pelo Convention.</p></div>
+    <div class="card"><h4>Escala de comunicação</h4><p>Cada fachada, cardápio e rede social de associado vira mídia do destino. O programa transforma a cadeia inteira em um canal de divulgação permanente de Itajaí — sem custo de mídia para o Convention.</p></div>
+  </div>
+
+  <h3 class="sub">O que o destino ganha · o que o associado ganha</h3>
+  <div class="grid g2">
+    <div class="featured">
+      <div class="eyebrow">Para o destino</div>
+      <h3 style="margin-top:8px;font-size:20px">Um só Itajaí, dito por muitas vozes</h3>
+      <ul style="color:rgba(255,255,255,0.9);margin-top:12px">
+        <li>Identidade turística consolidada e reconhecível</li>
+        <li>Padronização do uso da marca em toda a cadeia</li>
+        <li>Exposição multiplicada, sem custo de mídia</li>
+        <li>Base associativa maior e mais engajada</li>
+        <li>Receita própria para reinvestir no destino</li>
+      </ul>
+    </div>
+    <div class="card" style="padding:34px">
+      <div class="eyebrow" style="color:var(--orange)">Para o associado</div>
+      <h3 class="sub" style="margin-top:8px;font-size:20px">A marca da cidade trabalhando pelo seu negócio</h3>
+      <ul style="margin-top:12px">
+        <li>Direito de usar uma marca forte e afetiva</li>
+        <li>Arquivos oficiais, banco de imagens e templates prontos</li>
+        <li>Divulgação nos canais do Convention e em campanhas</li>
+        <li>Selo de pertencimento ao turismo oficial da cidade</li>
+        <li>Acesso a campanhas cooperadas e ações promocionais</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. COMO FUNCIONA ============ -->
+<section class="block wrap break" id="s2">
+  <span class="sec-num">Seção 2</span>
+  <h2 class="sec">Como funciona — o ciclo do programa</h2>
+  <p class="sec-lead">A lógica é simples e virtuosa: quanto mais a empresa usa a marca corretamente, mais ela ajuda a divulgar Itajaí; quanto mais forte o destino, mais valiosa a marca que ela carrega. O programa gira esse ciclo o ano todo.</p>
+
+  <div class="flow">
+    <div class="step"><div class="n">1</div><h5>Torna-se associada</h5><p>A empresa adere ao Convention em uma das quatro categorias.</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="n">2</div><h5>Recebe benefícios</h5><p>Assina o termo de uso, recebe os arquivos oficiais e o kit da categoria.</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="n">3</div><h5>Usa a marca</h5><p>Aplica a identidade em fachada, cardápio, redes e materiais, dentro do padrão.</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="n">4</div><h5>Divulga Itajaí</h5><p>Cada aplicação vira mídia espontânea do destino e reforça a marca da cidade.</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="n">5</div><h5>Fortalece o destino</h5><p>O destino cresce, a marca se valoriza e a associação fica mais atraente.</p></div>
+  </div>
+
+  <div class="callout">
+    <div class="lbl">Baixo atrito na entrada, valor crescente na permanência</div>
+    <p>A adesão precisa ser fácil — um formulário, um termo assinado e o kit liberado. O valor se aprofunda com o tempo: campanhas, licenciamento, rotas e destaque. Programas como o <strong>Super, Natural British Columbia</strong> liberam a marca com um único termo assinado e um adesivo de vitrine; o <strong>Made in SP</strong>, do Visite São Paulo, entrega manual e placa física ao aprovar. Itajaí adota a mesma leveza.</p>
+  </div>
+</section>
+
+<!-- ============ 3. CATEGORIAS ============ -->
+<section class="block wrap break" id="s3">
+  <span class="sec-num">Seção 3</span>
+  <h2 class="sec">Categorias de participação e naming</h2>
+  <p class="sec-lead">Nada de Bronze, Prata e Ouro — nomenclatura sem alma, que não diz nada sobre Itajaí. As categorias nascem do pertencimento: cada nome já conta o tamanho do vínculo da empresa com a cidade, do primeiro passo ao protagonismo. É a marca da casa, do nosso jeito. A escada sobe de quem adere, passa por quem defende, chega a quem é parceiro oficial e culmina em quem a cidade destaca.</p>
+
+  <h3 class="sub">As quatro categorias</h3>
+  <div class="tiers">
+    <div class="tier t1">
+      <div class="cap"><span class="lv">Nível 1 · Entrada</span><div class="nm">Associado</div></div>
+      <div class="bd">Para quem quer pertencer e usar a marca com correção. Direito de uso, arquivos oficiais e selo digital. A porta de entrada do destino.<span class="price">R$ a definir · anuidade</span></div>
+    </div>
+    <div class="tier t2">
+      <div class="cap"><span class="lv">Nível 2 · Engajamento</span><div class="nm">Embaixador</div></div>
+      <div class="bd">Para quem quer divulgar ativamente. Soma banco de conteúdo, templates, participação em campanhas e divulgação nos canais do Convention.<span class="price">R$ a definir · anuidade</span></div>
+    </div>
+    <div class="tier t3">
+      <div class="cap"><span class="lv">Nível 3 · Protagonismo</span><div class="nm">Parceiro Oficial</div></div>
+      <div class="bd">Para quem lidera o destino. Prioridade em ações, press trips, feiras, destaque no portal e voz na governança do programa.<span class="price">R$ a definir · anuidade</span></div>
+    </div>
+    <div class="tier t4">
+      <div class="cap"><span class="lv">Nível 4 · Referência</span><div class="nm">Destaque Maix Quirido</div></div>
+      <div class="bd">O topo. Curadoria por convite e critério de excelência. Direito a licenciar produtos, protagonismo em campanhas e representação do destino.<span class="price">R$ a definir · por convite</span></div>
+    </div>
+  </div>
+  <p style="font-size:13px;color:var(--ink-subtle)">O quarto nível é seletivo e reputacional: entra por convite e mérito, não apenas por pagamento. Isso protege o valor da marca — o modelo do <em>IN Amsterdam</em> e do selo <em>Turismo Qualificado BC</em>, em que o topo exige critério de qualidade verificável.</p>
+</section>
+
+<!-- ============ 4. BENEFÍCIOS ============ -->
+<section class="block wrap break" id="s4">
+  <span class="sec-num">Seção 4</span>
+  <h2 class="sec">Benefícios por categoria</h2>
+  <p class="sec-lead">Cada categoria acumula os benefícios da anterior. A matriz abaixo é a espinha comercial do programa: mostra ao associado exatamente o que ganha ao subir de nível.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:38%">Benefício</th>
+        <th>Associado</th>
+        <th>Embaixador</th>
+        <th>Parceiro Oficial</th>
+        <th>Destaque</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Licença de uso da marca</td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Arquivos oficiais da marca</td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Selo digital + assinatura de e-mail</td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Adesivos oficiais de vitrine</td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Banco de imagens e vídeos</td><td><span class="no">—</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Templates para redes sociais</td><td><span class="no">—</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Participação em campanhas cooperadas</td><td><span class="no">—</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Divulgação nas redes do Convention</td><td><span class="no">—</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Placa física de estabelecimento reconhecido</td><td><span class="no">—</span></td><td><span class="opt">opcional</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Destaque no portal Visit Itajaí</td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Prioridade em ações e acesso antecipado</td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Participação em feiras e press trips</td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Workshops, treinamentos e consultorias</td><td><span class="no">—</span></td><td><span class="opt">acesso</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Voz na governança do programa</td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✔</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Direito de licenciar produtos oficiais</td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="opt">mediante análise</span></td><td><span class="yes">✔</span></td></tr>
+      <tr><td>Protagonismo em campanhas e representação</td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✔</span></td></tr>
+    </tbody>
+    <caption>Matriz de referência. Os limites entre níveis podem ser calibrados na implantação conforme a realidade comercial de Itajaí.</caption>
+  </table>
+
+  <h3 class="sub">Catálogo completo de benefícios possíveis</h3>
+  <p>O programa pode ativar, gradualmente, todo o repertório abaixo — distribuindo-o entre categorias conforme amadurece:</p>
+  <ul class="two-col">
+    <li>Uso da marca da cidade</li>
+    <li>Acesso aos arquivos oficiais</li>
+    <li>Banco de imagens e de vídeos</li>
+    <li>Templates para redes sociais</li>
+    <li>Adesivos e selo digital</li>
+    <li>Assinatura de e-mail padronizada</li>
+    <li>Participação em campanhas cooperadas</li>
+    <li>Divulgação nas redes e eventos do Convention</li>
+    <li>Participação em press trips e feiras</li>
+    <li>Prioridade e acesso antecipado a ações</li>
+    <li>Uso em materiais turísticos oficiais</li>
+    <li>Destaque no portal Visit Itajaí</li>
+    <li>Comercialização de produtos oficiais</li>
+    <li>Acesso a materiais exclusivos</li>
+    <li>Workshops, treinamentos e consultorias</li>
+    <li>Placa física de reconhecimento</li>
+  </ul>
+</section>
+
+<!-- ============ 5. LICENCIAMENTO ============ -->
+<section class="block wrap break" id="s5">
+  <span class="sec-num">Seção 5</span>
+  <h2 class="sec">Política de licenciamento</h2>
+  <p class="sec-lead">Aqui o programa separa dois direitos que nunca devem se confundir: usar a marca na própria comunicação (todo associado tem) e produzir bens comerciais com a marca para vender (licenciamento, com regras, aprovação e, quando aplicável, royalties).</p>
+
+  <div class="grid g2">
+    <div class="card"><span class="ico">Trilha 1 · Uso próprio</span><h4>Licença de comunicação</h4><p>Direito de aplicar a marca em fachada, cardápio, site, redes, papelaria e materiais do próprio negócio. Concedida a todo associado via termo de uso. Sem royalties. Governada pelo manual da marca.</p></div>
+    <div class="card" style="border-color:var(--gold-beige)"><span class="ico" style="color:var(--brown-gold,#A86B11)">Trilha 2 · Comercial</span><h4>Licenciamento de produtos</h4><p>Direito de fabricar e vender produtos com a marca (souvenirs, vestuário, alimentos). Exige aprovação de amostra, critério de qualidade e contrato específico. Pode envolver royalties.</p></div>
+  </div>
+
+  <h3 class="sub">Produtos passíveis de licenciamento</h3>
+  <div style="margin:10px 0 20px">
+    <span class="pill">Camisetas</span><span class="pill">Bonés</span><span class="pill">Canecas</span><span class="pill">Ecobags</span><span class="pill">Ímãs</span><span class="pill">Chaveiros</span><span class="pill">Souvenirs</span><span class="pill">Livros</span><span class="pill">Alimentos</span><span class="pill">Bebidas</span><span class="pill">Artesanato</span>
+  </div>
+
+  <h3 class="sub">Regras da política</h3>
+  <table>
+    <thead><tr><th style="width:30%">Item</th><th>Definição</th></tr></thead>
+    <tbody>
+      <tr><td class="tier-h">Quem pode produzir</td><td>Associados de nível Parceiro Oficial e Destaque, mediante análise; e produtores externos credenciados por um agente de licenciamento designado pelo Convention.</td></tr>
+      <tr><td class="tier-h">Quem aprova</td><td>O Comitê de Marca do Convention, com parecer técnico de qualidade e conformidade com o manual da marca.</td></tr>
+      <tr><td class="tier-h">Critérios mínimos de qualidade</td><td>Aprovação de protótipo/amostra; fidelidade cromática e tipográfica à marca; padrão de acabamento; origem e rastreabilidade; adequação ao posicionamento da cidade.</td></tr>
+      <tr><td class="tier-h">Processo de aprovação</td><td>Solicitação → conceito → protótipo → aprovação de arte e embalagem → autorização por escrito. O Convention mantém direito de inspeção em qualquer etapa.</td></tr>
+      <tr><td class="tier-h">Royalties</td><td>Percentual modesto sobre a venda quando houver escala comercial; podem ser dispensados para micro e pequenos produtores locais e artesãos. O objetivo primário é qualidade e autenticidade, não maximizar receita.</td></tr>
+      <tr><td class="tier-h">Exclusividades</td><td>Concedidas por categoria de produto e por prazo, quando estratégico. Exclusividade nunca é automática — é decisão do Comitê.</td></tr>
+      <tr><td class="tier-h">Validade</td><td>Autorização por prazo determinado (ex.: 12 meses), vinculada à manutenção da associação e do padrão de qualidade.</td></tr>
+      <tr><td class="tier-h">Renovação</td><td>Mediante reavaliação de qualidade e adimplência. Perda da associação encerra a autorização.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout blue">
+    <div class="lbl">Modelo de referência</div>
+    <p>O <strong>I ❤ NY</strong> concentra o licenciamento comercial em um agente especializado que recruta fabricantes, fixa padrões de qualidade, cobra royalties revertidos ao turismo e fiscaliza contra falsificação. Itajaí pode começar enxuto — poucos produtos, artesãos locais, royalty simbólico — e profissionalizar com um agente quando houver escala.</p>
+  </div>
+</section>
+
+<!-- ============ 6. CAMPANHAS COOPERADAS ============ -->
+<section class="block wrap break" id="s6">
+  <span class="sec-num">Seção 6</span>
+  <h2 class="sec">Campanhas cooperadas</h2>
+  <p class="sec-lead">O Convention organiza campanhas coletivas ao longo do ano; os associados aderem e recebem o pacote pronto. É o mecanismo que transforma a marca em movimento e, ao mesmo tempo, uma das principais fontes de receita do programa.</p>
+
+  <h3 class="sub">Campanhas do calendário</h3>
+  <div style="margin:10px 0 24px">
+    <span class="pill">Verão</span><span class="pill">Férias</span><span class="pill">The Ocean Race</span><span class="pill">Marejada</span><span class="pill">Temporada de Cruzeiros</span><span class="pill">Natal</span><span class="pill">Carnaval</span><span class="pill">Festival Gastronômico</span>
+  </div>
+
+  <h3 class="sub">O que o associado recebe ao aderir</h3>
+  <div class="grid g3">
+    <div class="card"><p>Artes e peças digitais prontas</p></div>
+    <div class="card"><p>Vídeos e reels da campanha</p></div>
+    <div class="card"><p>Posts e roteiros para redes</p></div>
+    <div class="card"><p>Materiais impressos padronizados</p></div>
+    <div class="card"><p>Kit de vitrine e ponto de venda</p></div>
+    <div class="card"><p>Presença nos canais do Convention</p></div>
+  </div>
+
+  <h3 class="sub">Três modelos de adesão — do mais leve ao mais robusto</h3>
+  <table>
+    <thead><tr><th>Modelo</th><th>Como funciona</th><th>Referência</th></tr></thead>
+    <tbody>
+      <tr><td class="tier-h">Adesão simples</td><td>O associado adota a campanha e aplica os materiais no próprio negócio, sem custo adicional além da anuidade. Espalha a marca com baixo atrito.</td><td>Destination BC</td></tr>
+      <tr><td class="tier-h">Compra coletiva de mídia</td><td>Os associados entram em um fundo comum de mídia e compram, juntos, espaço que nenhum conseguiria sozinho — com desconto e alcance ampliado.</td><td>Visit California (retorno de 2,2×)</td></tr>
+      <tr><td class="tier-h">Fundo com contrapartida</td><td>O associado investe um valor e o Convention adiciona uma contrapartida proporcional, priorizando propostas que reúnem vários associados.</td><td>Pure Michigan</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <div class="lbl">Princípio de desenho</div>
+    <p>As campanhas são <strong>opcionais e escalonadas por contribuição</strong>. A contrapartida do Convention é reservada a propostas que seguem o manual da marca e que <strong>envolvem mais de um associado</strong> — recompensando colaboração, não promoção isolada.</p>
+  </div>
+</section>
+
+<!-- ============ 7. BANCO DE CONTEÚDO ============ -->
+<section class="block wrap break" id="s7">
+  <span class="sec-num">Seção 7</span>
+  <h2 class="sec">Banco oficial de conteúdo</h2>
+  <p class="sec-lead">Um programa permanente que dá ao associado o que ele mais precisa e menos tem: material profissional pronto para usar. É o benefício de maior valor percebido no dia a dia — e o que mais fideliza.</p>
+
+  <div class="grid g4">
+    <div class="card"><span class="ico">Imagem</span><p>Fotos, tomadas de drone e banco de imagens do destino</p></div>
+    <div class="card"><span class="ico">Vídeo</span><p>Vídeos institucionais, reels e cortes verticais</p></div>
+    <div class="card"><span class="ico">Aplicação</span><p>Logos, mockups e apresentações institucionais</p></div>
+    <div class="card"><span class="ico">Produção</span><p>Templates editáveis para redes e materiais impressos</p></div>
+  </div>
+
+  <h3 class="sub">Como o banco opera</h3>
+  <ul>
+    <li><strong>Acesso permissionado por categoria.</strong> Cada nível libera um conjunto de acervo; links com validade e controle de download, à moda dos bancos de DMOs como o <em>BC Content Hub</em>.</li>
+    <li><strong>Curadoria contínua.</strong> O acervo é atualizado a cada campanha e temporada, sempre dentro do padrão da marca.</li>
+    <li><strong>Conteúdo dos associados alimenta o banco.</strong> Fotos e vídeos enviados pelos associados, uma vez aprovados, entram no acervo comum — o destino se documenta a si mesmo.</li>
+    <li><strong>Início enxuto.</strong> Pode começar em uma pasta organizada no Google Workspace (que a estrutura já opera) e evoluir para uma plataforma dedicada quando houver volume.</li>
+  </ul>
+</section>
+
+<!-- ============ 8. ATIVAÇÃO ANUAL ============ -->
+<section class="block wrap break" id="s8">
+  <span class="sec-num">Seção 8</span>
+  <h2 class="sec">Programa de ativação anual</h2>
+  <p class="sec-lead">A marca precisa estar viva o ano inteiro, não só quando tem campanha no ar. Do rio pro mar, essas ações mantêm o Movimento Maix Quirido em movimento — dão motivo pro associado participar e geram conteúdo e mídia espontânea o tempo todo.</p>
+
+  <div class="grid g3">
+    <div class="card"><span class="ico">Marco anual</span><h4>Mês da Marca</h4><p>Um mês dedicado a celebrar e ativar a marca em toda a cidade, com metas de adoção e ações coordenadas.</p></div>
+    <div class="card"><span class="ico">Institucional</span><h4>Semana do Turismo</h4><p>Programação de encontros, premiações e capacitação para a cadeia turística associada.</p></div>
+    <div class="card"><span class="ico">Sazonal</span><h4>Campanhas temáticas</h4><p>Ativações amarradas ao calendário do destino: verão, cruzeiros, TOR, Marejada, Natal.</p></div>
+    <div class="card"><span class="ico">Digital</span><h4>Desafios nas redes</h4><p>Ações participativas que mobilizam associados e moradores a produzir conteúdo com a marca.</p></div>
+    <div class="card"><span class="ico">Ponto de venda</span><h4>Vitrines Maix Quiridas</h4><p>Concurso de vitrines e ambientação de estabelecimentos com a identidade da cidade.</p></div>
+    <div class="card"><span class="ico">Reconhecimento</span><h4>Empresa Destaque do Mês</h4><p>Curadoria mensal que premia e divulga associados que melhor ativam a marca.</p></div>
+    <div class="card"><span class="ico">Experiência</span><h4>Passaporte Maix Quirido</h4><p>Passaporte do visitante que carimba em estabelecimentos associados, premiando quem percorre o destino.</p></div>
+    <div class="card"><span class="ico">Roteiro</span><h4>Circuito Maix Quirido</h4><p>Circuitos temáticos que conectam associados em experiências guiadas pela cidade.</p></div>
+    <div class="card"><span class="ico">Rotas</span><h4>Rotas do destino</h4><p>Rota Gastronômica, Rota dos Hotéis, Rota dos Cafés e Rota dos Atrativos — todas sob a marca da cidade.</p></div>
+  </div>
+
+  <div class="callout">
+    <div class="lbl">Por que as rotas importam</div>
+    <p>As rotas resolvem dois problemas de uma vez: dão ao visitante um roteiro pronto e dão ao associado um motivo comercial concreto para estar no programa. Uma Rota Gastronômica “Maix Quirida” é, ao mesmo tempo, produto turístico, campanha de marca e argumento de venda da associação.</p>
+  </div>
+</section>
+
+<!-- ============ 9. GOVERNANÇA ============ -->
+<section class="block wrap break" id="s9">
+  <span class="sec-num">Seção 9</span>
+  <h2 class="sec">Governança</h2>
+  <p class="sec-lead">Uma marca sem governança vira bagunça. Estas regras definem quem decide o quê, como se protege a marca e como se corrige o uso indevido — a estrutura que garante que o selo sempre signifique qualidade.</p>
+
+  <div class="grid g2">
+    <div class="card"><h4>Quem aprova o uso</h4><p>O Comitê de Marca do Convention, com um <strong>guardião da marca</strong> — um contato único e nomeado — como canal de aprovação e apoio ao associado. Modelo do responsável de marca da VisitBritain.</p></div>
+    <div class="card"><h4>Quem analisa novos materiais</h4><p>O guardião da marca faz a triagem; casos comerciais e de licenciamento sobem ao Comitê de Marca para parecer técnico.</p></div>
+    <div class="card"><h4>Quem aprova licenciamentos</h4><p>O Comitê de Marca, com base nos critérios de qualidade da Seção 5 e, quando houver, no parecer do agente de licenciamento.</p></div>
+    <div class="card"><h4>Quem pode utilizar</h4><p>Apenas associados adimplentes, com termo de uso assinado, dentro da categoria contratada e do manual da marca.</p></div>
+    <div class="card"><h4>Como denunciar uso incorreto</h4><p>Canal direto ao guardião da marca (formulário e e-mail). Qualquer associado ou cidadão pode reportar uso fora do padrão ou não autorizado.</p></div>
+    <div class="card"><h4>Como revogar autorizações</h4><p>Notificação → prazo de correção → suspensão → revogação, em caso de uso indevido, quebra de padrão de qualidade ou perda da associação.</p></div>
+  </div>
+
+  <div class="callout blue">
+    <div class="lbl">Titularidade e decisão</div>
+    <p>A marca “A Cidade Maix Quirida” é <strong>registrada pelo Convention &amp; Visitors Bureau de Itajaí</strong> e foi desenvolvida em parceria com a SETUR, para uso de toda a cidade. A SETUR apoia o programa em todas as frentes; a <strong>palavra final sobre uso, licenciamento e governança é do Convention</strong> — é ele quem aprova, autoriza e zela pela marca.</p>
+  </div>
+</section>
+
+<!-- ============ 10. INDICADORES ============ -->
+<section class="block wrap break" id="s10">
+  <span class="sec-num">Seção 10</span>
+  <h2 class="sec">Indicadores de sucesso</h2>
+  <p class="sec-lead">O programa se mede em quatro dimensões — adesão, ativação, engajamento e receita — mais os indicadores de valor que o associado brasileiro mais reconhece: negócios gerados e mídia conquistada.</p>
+
+  <table>
+    <thead><tr><th style="width:22%">Dimensão</th><th>Indicadores</th></tr></thead>
+    <tbody>
+      <tr><td class="tier-h">Adesão</td><td>Nº de associados por categoria; nº de estabelecimentos com a marca; cobertura geográfica na cidade; crescimento da base associativa.</td></tr>
+      <tr><td class="tier-h">Ativação</td><td>% de associados que efetivamente usam a marca; adesivos e placas instalados; downloads no banco de conteúdo; empresas ativas por segmento.</td></tr>
+      <tr><td class="tier-h">Engajamento</td><td>Adesão às campanhas; participação em ações, feiras e treinamentos; engajamento nas redes do conteúdo co-marcado; materiais distribuídos.</td></tr>
+      <tr><td class="tier-h">Receita</td><td>Anuidades arrecadadas; recursos captados em campanhas cooperadas e contrapartidas; royalties de produtos licenciados; receita por associado.</td></tr>
+      <tr><td class="tier-h">Valor gerado</td><td>Negócios e oportunidades geradas para associados; alcance das campanhas; mídia espontânea; produtos licenciados; ações promocionais executadas.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <div class="lbl">A métrica que retém o associado</div>
+    <p>Convention Bureaus brasileiros que prosperam — como o de Gramado e Canela — reportam valor em <strong>unidades de negócio gerado</strong> (“24 oportunidades de negócio para associados”). É essa linguagem, e não o alcance abstrato, que recruta e mantém o associado. O programa deve medir e comunicar quanto negócio ele devolve a quem participa.</p>
+  </div>
+</section>
+
+<!-- ============ 11. RECEITA ============ -->
+<section class="block wrap break" id="s11">
+  <span class="sec-num">Seção 11</span>
+  <h2 class="sec">Oportunidades comerciais e receita</h2>
+  <p class="sec-lead">A receita não é o motivo do programa — o motivo é unir a cidade numa só forma de comunicar Itajaí. Mas todo programa precisa de combustível pra rodar o ano todo. Estas fontes se somam, amadurecem em ritmos diferentes e mantêm a engrenagem girando, com excedente pra reinvestir no próprio destino.</p>
+
+  <div class="grid g3">
+    <div class="card"><span class="ico">Base recorrente</span><h4>Planos de associação</h4><p>Anuidades por categoria — a receita previsível que sustenta a estrutura do programa.</p></div>
+    <div class="card"><span class="ico">Escala</span><h4>Campanhas cooperadas</h4><p>Compra coletiva de mídia e fundos com contrapartida — receita que cresce com a base engajada.</p></div>
+    <div class="card"><span class="ico">Marca aplicada</span><h4>Licenciamento de produtos</h4><p>Royalties sobre bens comerciais com a marca, quando houver escala.</p></div>
+    <div class="card"><span class="ico">Materiais</span><h4>Venda de materiais oficiais</h4><p>Kits promocionais, placas, adesivos e materiais de ponto de venda.</p></div>
+    <div class="card"><span class="ico">Patrocínio</span><h4>Ativações patrocinadas</h4><p>Ações do calendário abertas ao patrocínio de marcas e parceiros institucionais.</p></div>
+    <div class="card"><span class="ico">Sustentabilidade</span><h4>Modelo híbrido de custeio</h4><p>Anuidades combinadas a uma eventual participação em taxa de turismo, à moda do CVB de Gramado — para de-riscar o orçamento.</p></div>
+  </div>
+
+  <div class="callout blue">
+    <div class="lbl">Recomendação de sustentação financeira</div>
+    <p>Não fazer a receita depender do logo. A marca deve circular com baixo atrito (para se espalhar); o dinheiro entra pelas <strong>anuidades, pelas campanhas e pelo licenciamento</strong>. Confundir as trilhas — cobrar caro pelo uso simples da marca — sufoca a adoção e mata o efeito de rede que dá valor à própria marca.</p>
+  </div>
+</section>
+
+<!-- ============ 12. BENCHMARKS ============ -->
+<section class="block wrap break" id="s12">
+  <span class="sec-num">Seção 12</span>
+  <h2 class="sec">Referências e benchmarks</h2>
+  <p class="sec-lead">Este programa não é um exercício teórico: cada mecanismo aqui já foi testado por destinos de referência, no Brasil e no mundo. Abaixo, as práticas mais adaptáveis à realidade de Itajaí.</p>
+
+  <h3 class="sub">Referências internacionais</h3>
+  <div class="grid g2">
+    <div class="bm"><div class="flag">Canadá · Colúmbia Britânica</div><h4>Super, Natural British Columbia</h4><p>Acesso à marca por um único termo assinado, sem taxa, liberando o kit de marca; adesivo de vitrine gratuito. Campanhas cooperadas são um fundo à parte, por proposta.</p><div class="take"><b>Adaptar:</b> entrada de baixo atrito — um termo + um adesivo de vitrine — com campanhas tratadas separadamente.</div></div>
+    <div class="bm"><div class="flag">EUA · Michigan</div><h4>Pure Michigan</h4><p>Licença de logo pedida por aplicação, com auditoria; campanhas em menu de preços, incluindo a modalidade em que o parceiro investe e o DMO dobra o valor.</p><div class="take"><b>Adaptar:</b> o fundo com contrapartida — o associado investe, o Convention complementa — como motor de campanhas.</div></div>
+    <div class="bm"><div class="flag">EUA · Califórnia</div><h4>Visit California — mídia cooperada</h4><p>Fundo comum de mídia com desconto e alcance ampliado; retorno de 2,2× divulgado como argumento de recrutamento; entrada acessível a pequenos operadores.</p><div class="take"><b>Adaptar:</b> a compra coletiva de mídia e a publicação do retorno como gancho de captação.</div></div>
+    <div class="bm"><div class="flag">EUA · Nova York</div><h4>I ❤ NY — licenciamento</h4><p>Licenciamento comercial via agente especializado, com padrões de qualidade, royalties revertidos ao turismo e fiscalização contra falsificação.</p><div class="take"><b>Adaptar:</b> o modelo de agente de licenciamento e critério de qualidade para os produtos oficiais.</div></div>
+    <div class="bm"><div class="flag">Holanda · Amsterdã</div><h4>I amsterdam / amsterdam&amp;partners</h4><p>Fundação público-privada com 800+ parceiros; admissão com critérios de qualidade verificáveis (referências, tempo de mercado, atendimento a reclamações).</p><div class="take"><b>Adaptar:</b> os critérios de admissão como filtro de qualidade do topo do programa; a governança público-privada.</div></div>
+    <div class="bm"><div class="flag">Reino Unido</div><h4>VisitBritain · GREAT</h4><p>Manual de marca publicado, com um responsável de projeto por parceiro e um time central de marca para dúvidas técnicas — um canal único de aprovação e apoio.</p><div class="take"><b>Adaptar:</b> o guardião da marca — um contato nomeado — como canal único de consistência.</div></div>
+  </div>
+
+  <h3 class="sub">Referências brasileiras</h3>
+  <div class="grid g2">
+    <div class="bm"><div class="flag">São Paulo · SP</div><h4>Made in SP — Visite São Paulo CVB</h4><p>Categoria de selo por adesão: formulário → assinatura do termo de uso de marca → aprovação → entrega de manual com arquivos e placa física. Selo tratado como marca de origem, qualidade e autenticidade.</p><div class="take"><b>Adaptar (prioridade máxima):</b> é o fluxo de governança quase pronto para o “Maix Quirido” — brasileiro, juridicamente limpo e replicável.</div></div>
+    <div class="bm"><div class="flag">Balneário Camboriú · SC</div><h4>BC Convention</h4><p>Cidade vizinha: 170+ associados por categoria com mensalidade; selo de qualidade próprio (“Turismo Qualificado BC”); projeto regional de promoção (Costa Verde &amp; Mar) com etapas de roadshow.</p><div class="take"><b>Adaptar:</b> a divisão em três — associação (estrutura) + selo (qualidade) + roadshow (promoção) — e coordenar, não competir, com a promoção regional.</div></div>
+    <div class="bm"><div class="flag">Gramado e Canela · RS</div><h4>Gramado e Canela CVB</h4><p>Fundação sem fins lucrativos; custeio híbrido — participação em taxa de turismo dos hotéis + mensalidades. Reporta valor em oportunidades de negócio geradas aos associados.</p><div class="take"><b>Adaptar:</b> o custeio híbrido para de-riscar o orçamento e a métrica de negócio gerado por associado.</div></div>
+    <div class="bm"><div class="flag">Foz do Iguaçu · PR</div><h4>Visit Iguassu</h4><p>CVB trinacional; associação por categoria (hotéis, atrativos, gastronomia, receptivos, agências, comércio) com mensalidade e benefícios promocionais por categoria.</p><div class="take"><b>Adaptar:</b> a espinha categoria → mensalidade → benefício promocional escalonado.</div></div>
+  </div>
+
+  <div class="callout">
+    <div class="lbl">Síntese dos benchmarks para Itajaí</div>
+    <p>Separar explicitamente as três trilhas (uso, associação, licenciamento); copiar o fluxo de selo do <strong>Made in SP</strong>; entrar com termo + adesivo de vitrine (<strong>British Columbia</strong>); custear em modelo híbrido (<strong>Gramado</strong>); mover campanhas por contrapartida e mídia coletiva (<strong>Michigan / Califórnia</strong>); condicionar o topo a critério de qualidade (<strong>Amsterdã / BC</strong>); nomear um guardião da marca (<strong>VisitBritain</strong>); e reportar valor em negócio gerado ao associado.</p>
+  </div>
+</section>
+
+<!-- ============ 13. CALENDÁRIO + ROADMAP ============ -->
+<section class="block wrap break" id="s13">
+  <span class="sec-num">Seção 13</span>
+  <h2 class="sec">Calendário e roteiro de implantação</h2>
+  <p class="sec-lead">O programa é permanente, mas nasce em fases. O calendário mantém a marca viva o ano todo; o roteiro leva o programa do papel à rua em quatro passos.</p>
+
+  <h3 class="sub">Calendário anual de ativação</h3>
+  <table>
+    <thead><tr><th>Período</th><th>Ativação âncora</th><th>Foco</th></tr></thead>
+    <tbody>
+      <tr><td>Verão · Jan–Fev</td><td>Campanha Verão + Vitrines Maix Quiridas</td><td>Pico de fluxo; marca na rua e no ponto de venda</td></tr>
+      <tr><td>Carnaval · Fev–Mar</td><td>Campanha Carnaval</td><td>Ativação festiva e conteúdo digital</td></tr>
+      <tr><td>Outono · Abr–Mai</td><td>Mês da Marca + Semana do Turismo</td><td>Adesão, capacitação e premiações</td></tr>
+      <tr><td>Inverno · Jun–Ago</td><td>Festival Gastronômico + Rotas</td><td>Rotas do destino e conteúdo de baixa temporada</td></tr>
+      <tr><td>Primavera · Set–Out</td><td>Marejada</td><td>Maior evento; campanha cooperada de grande porte</td></tr>
+      <tr><td>Cruzeiros · Out–Abr</td><td>Temporada de Cruzeiros</td><td>Recepção do visitante e Passaporte Maix Quirido</td></tr>
+      <tr><td>Fim de ano · Nov–Dez</td><td>Natal + Réveillon</td><td>Encerramento do ciclo e balanço de indicadores</td></tr>
+      <tr><td>Permanente · 2026–2027</td><td>The Ocean Race</td><td>Plataforma de projeção internacional da marca</td></tr>
+    </tbody>
+  </table>
+
+  <h3 class="sub">Roteiro de implantação</h3>
+  <div class="roadmap">
+    <div class="phase"><div class="when">Fase 1<small>Mês 1–2</small></div><div><h4>Fundação</h4><p>Formalizar a cessão de uso da marca entre SETUR e Convention; constituir o Comitê de Marca; nomear o guardião da marca; fechar o manual e os termos de uso.</p></div></div>
+    <div class="phase"><div class="when">Fase 2<small>Mês 2–4</small></div><div><h4>Kit e categorias</h4><p>Montar os quatro kits de categoria, o banco de conteúdo inicial (Google Workspace), os adesivos e o selo digital; publicar a tabela de benefícios e anuidades.</p></div></div>
+    <div class="phase"><div class="when">Fase 3<small>Mês 4–6</small></div><div><h4>Adesão-piloto</h4><p>Recrutar um primeiro grupo de associados-âncora (hotéis, gastronomia, atrativos); lançar no Mês da Marca; instalar adesivos e placas; medir a ativação.</p></div></div>
+    <div class="phase"><div class="when">Fase 4<small>Mês 6–12</small></div><div><h4>Escala e receita</h4><p>Abrir as campanhas cooperadas; iniciar o licenciamento-piloto com artesãos locais; publicar o primeiro relatório de indicadores; abrir a captação de patrocínio.</p></div></div>
+  </div>
+
+  <div class="featured" style="margin-top:30px">
+    <div class="eyebrow">Chamada à adesão</div>
+    <h3 style="font-size:26px;margin:10px 0;font-family:'Fraunces';font-variation-settings:'opsz' 72;font-weight:500;letter-spacing:-0.01em">Uma marca só é da cidade quando a cidade inteira carrega ela.</h3>
+    <p style="font-size:16px;max-width:680px">O Convention chama hotéis, restaurantes, atrativos, agências, receptivos, eventos e todo o comércio de Itajaí pra vestir a marca da cidade — e transformar a “Maix Quirida” num movimento de todo mundo. Aqui tem raiz, aqui tem mar, aqui tem um jeito só nosso de receber. Associe-se, use a marca, conte Itajaí do nosso jeito — e, juntos, a gente torna essa cidade a maix quirida do Brasil.</p>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div>
+      <strong>Convention &amp; Visitors Bureau de Itajaí</strong><br>
+      <span class="accent">Programa de Ativação e Licenciamento da Marca</span> · Itajaí. A Cidade Maix Quirida.
+    </div>
+    <div style="text-align:right;font-size:11.5px;color:rgba(255,255,255,0.6)">
+      Minuta v1.0 · para contribuição do Convention<br>
+      Marca registrada pelo Convention &amp; Visitors Bureau de Itajaí · desenvolvida com a SETUR
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
